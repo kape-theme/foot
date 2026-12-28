@@ -58,7 +58,7 @@ Kape is a warm, dark color scheme for **Foot** terminal emulator, rooted in coff
 
 | Color | Normal | Bright |
 |-------|--------|--------|
-| Black | `#060505` | `#1e1c1a` |
+| Black | `#0d0c0b` | `#24221f` |
 | Red | `#b53535` | `#c94040` |
 | Green | `#b4c76e` | `#cad98a` |
 | Yellow | `#e7bb5c` | `#f0cc7a` |
@@ -92,7 +92,7 @@ You can override specific colors in your `~/.config/foot/foot.ini` after the inc
 include=~/.config/foot/themes/kape-dark.ini
 # Override specific colors if desired
 foreground=d4be98
-background=060505
+background=0d0c0b
 ```
 
 ## Terminal Features
